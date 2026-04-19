@@ -4,6 +4,23 @@
 
 ---
 
+## Table of Contents 🤖
+
+- [What Is NeuralNative?](#what-is-neuralnative)
+- [Install](#install)
+- [5-Minute Quick Start](#5-minute-quick-start)
+- [How the AI Finds Your Player](#how-the-ai-finds-your-player)
+- [Target Filter Reference](#target-filter-reference)
+- [Config Asset Reference (UNeuralNativeConfig)](#config-asset-reference-uneuralnativeconfig)
+- [State Machine](#state-machine)
+- [Blueprint Integration](#blueprint-integration)
+- [C++ Extension](#c-extension)
+- [Native Gameplay Tags Reference](#native-gameplay-tags-reference)
+- [Multi-Target Games (Multiplayer, Co-op)](#multi-target-games-multiplayer-co-op)
+- [Performance Notes](#performance-notes)
+- [Credits](#credits)
+
+
 ## What Is NeuralNative?
 
 NeuralNative is a **zero-asset, plug-and-play AI framework** that replaces Behavior Trees, Blackboards, and EQS with a single C++ Actor Component. Drop it on any Character or Pawn, set one tag on your player, and your NPC is alive — patrolling, perceiving, engaging, strafing, retreating, and searching — with no editor setup, no asset pipeline, and no compile-time changes to your existing classes.
