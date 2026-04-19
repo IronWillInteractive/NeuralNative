@@ -1,0 +1,29 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "NeuralNative",
+	"Description": "Plug-and-Play Pure C++ AI Framework for Unreal Engine 5.5-5.7. Zero Behavior Tree, Zero Blackboard, Zero Asset Setup. Drop it in and go. By Iron Will Interactive | Author: Asterisk",
+	"Category": "AI",
+	"CreatedBy": "Iron Will Interactive",
+	"CreatedByURL": "https://ironwillinteractive.com",
+	"DocsURL": "",
+	"MarketplaceURL": "",
+	"SupportURL": "",
+	"CanContainContent": true,
+	"IsBetaVersion": false,
+	"IsExperimentalVersion": false,
+	"Installed": false,
+	"Modules": [
+		{
+			"Name": "NeuralNative",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"AIModule",
+				"GameplayTags",
+				"NavigationSystem"
+			]
+		}
+	]
+}
